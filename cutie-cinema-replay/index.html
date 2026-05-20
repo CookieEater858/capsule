@@ -1,208 +1,334 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> - Album</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUTIE CINEMA REPLAY by capsule // CookieEater858</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <style>
     body {
-        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        line-height: 1.5;
-        color: #333;
-        margin: 0;
-        padding: 20px;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      color: #333;
+      margin: 0;
+      padding: 20px;
     }
+
     .container {
-        max-width: 600px;
-        margin: 0 auto;
+      max-width: 600px;
+      margin: 0 auto;
     }
-    h1, h2, h3 { margin-top: 0; color: #111; }
-    .subtitle { color: #666; font-size: 0.9rem; margin-top: -10px; margin-bottom: 20px; }
-    .album-block { margin-bottom: 40px; border-bottom: 1px solid #eee; padding-bottom: 30px; }
-    .album-block:last-child { border-bottom: none; }
-    .tracklist { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.95rem; }
-    .tracklist th { text-align: left; padding: 8px; border-bottom: 2px solid #eee; color: #555; }
-    .tracklist td { padding: 8px; border-bottom: 1px solid #eee; vertical-align: top; }
-    .tracklist tr:last-child td { border-bottom: none; }
-    .track-num { width: 40px; color: #888; }
-    .track-meta { font-size: 0.85rem; color: #666; }
-    .links a { margin-right: 8px; text-decoration: none; color: #0066cc; font-size: 0.85rem; font-weight: bold; }
-    .links a:hover { text-decoration: underline; }
-    .scans { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 10px; margin-top: 15px; }
-    .scan-item { text-align: center; font-size: 0.75rem; color: #555; }
-    .scan-item img { max-width: 100%; height: auto; border-radius: 4px; border: 1px solid #ddd; }
-    </style>
+
+    h1,
+    h2,
+    h3 {
+      margin-top: 0;
+      color: #111;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: -10px;
+      margin-bottom: 20px;
+    }
+
+    .album-block {
+      margin-bottom: 40px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 30px;
+    }
+
+    .album-block:last-child {
+      border-bottom: none;
+    }
+
+    .tracklist {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      font-size: 0.95rem;
+    }
+
+    .tracklist th {
+      text-align: left;
+      padding: 8px;
+      border-bottom: 2px solid #eee;
+      color: #555;
+    }
+
+    .tracklist td {
+      padding: 8px;
+      border-bottom: 1px solid #eee;
+      vertical-align: top;
+    }
+
+    .tracklist tr:last-child td {
+      border-bottom: none;
+    }
+
+    .track-num {
+      width: 40px;
+      color: #888;
+    }
+
+    .track-meta {
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    .links a {
+      margin-right: 8px;
+      text-decoration: none;
+      color: #0066cc;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    .scans {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .scan-item {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #555;
+    }
+
+    .scan-item img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+    }
+  </style>
 </head>
+
 <body>
-<div class="container">
+  <div class="container">
     <h1></h1>
     <div class="album-block">
-<div style="display:flex;justify-content:space-between;"><div><h2>capsule - CUTIE CINEMA REPLAY</h2><p>capsule's second album, released March 19, 2003.<br/>This album was only released on CD. However, CUTIE CINEMA PRE-PLAY, a preview limited-edition version of the album, was only sold on 12" vinyl, featuring "open", "sweet time replay", "plastic girl", "candy cutie" and "fashion fashion".</p></div> <img src="thumbs/cover_small.jpg" alt="Front album cover thumbnail"/></div>
-  
-  <table class="tracklist">
-    <thead><tr><th>#</th><th>Title</th><th>Len</th><th>Downloads</th></tr></thead>
-    <tbody>
-      <tr>
-        <td class="track-num">1</td>
-        <td>open</td>
-        <td>0:12</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/01%20open.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/01%20open.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">2</td>
-        <td>sweet time replay <span class="track-meta">(feat. Dahlia)</span></td>
-        <td>3:28</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/02%20sweet%20time%20replay.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/02%20sweet%20time%20replay.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">3</td>
-        <td>キャンディーキューティー <span class="track-meta">(feat. Sonic Coaster Pop)</span></td>
-        <td>3:38</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/03%20キャンディーキューティー.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/03%20キャンディーキューティー.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">4</td>
-        <td>プラスチックガール <span class="track-meta">(feat. EeL)</span></td>
-        <td>5:16</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/04%20%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%AC%E3%83%BC%E3%83%AB.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/04%20%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%AC%E3%83%BC%E3%83%AB.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">5</td>
-        <td>french lesson <span class="track-meta">(feat. サブ&まみ)</span></td>
-        <td>3:26</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/05%20french%20lesson.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/05%20french%20lesson.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">6</td>
-        <td>music controller (piconova-mix)</td>
-        <td>4:27</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/06%20music%20controller%20%28piconova-mix%29.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/06%20music%20controller%20%28piconova-mix%29.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">7</td>
-        <td>おでかけ GO! GO! <span class="track-meta">(feat. Sylvia55)</span></td>
-        <td>4:05</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/07%20%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91%20GO%21%20GO%21.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/07%20%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91%20GO%21%20GO%21.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">8</td>
-        <td>fashion fashion <span class="track-meta">(feat. EeL)</span></td>
-        <td>6:14</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/08%20fashion%20fashion.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/08%20fashion%20fashion.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">9</td>
-        <td>ウダガワフライデー <span class="track-meta">(feat. COPTER 4016882)</span></td>
-        <td>4:19</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/09%20%E3%82%A6%E3%83%80%E3%82%AC%E3%83%AF%E3%83%95%E3%83%A9%E3%82%A4%E3%83%87%E3%83%BC.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/09%20%E3%82%A6%E3%83%80%E3%82%AC%E3%83%AF%E3%83%95%E3%83%A9%E3%82%A4%E3%83%87%E3%83%BC.mp3">MP3</a></td>
-      </tr>
-      <tr>
-        <td class="track-num">10</td>
-        <td>close</td>
-        <td>0:58</td>
-        <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/10%20close.flac">FLAC</a> <a href="https://archive.org/download/capsule-cutie-cinema-replay/10%20close.flac">MP3</a></td>
-      </tr>
-    </tbody>
-  </table>
-  <br/><h3>Media</h3>
-  <div class="scans">
-    <div class="scan-item">
-      <a href="scans/cover.jpg" target="_blank">
-        <img src="thumbs/cover.jpg" alt="Front cover">
-      </a>
-      <div>Front cover</div>
+      <div style="display:flex;justify-content:space-between;">
+        <div>
+          <h2>capsule - CUTIE CINEMA REPLAY</h2>
+          <p>capsule's second album, released March 19, 2003.<br />This album was only released on CD. However, CUTIE
+            CINEMA PRE-PLAY, a preview limited-edition version of the album, was only sold on 12" vinyl, featuring
+            "open", "sweet time replay", "plastic girl", "candy cutie" and "fashion fashion".</p>
+        </div> <img src="thumbs/cover_small.jpg" alt="Front album cover thumbnail" />
+      </div>
+
+      <table class="tracklist">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Title</th>
+            <th>Len</th>
+            <th>Downloads</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="track-num">1</td>
+            <td>open</td>
+            <td>0:12</td>
+            <td class="links"><a href="https://archive.org/download/capsule-cutie-cinema-replay/01%20open.flac">FLAC</a>
+              <a href="https://archive.org/download/capsule-cutie-cinema-replay/01%20open.mp3">MP3</a></td>
+          </tr>
+          <tr>
+            <td class="track-num">2</td>
+            <td>sweet time replay <span class="track-meta">(feat. Dahlia)</span></td>
+            <td>3:28</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/02%20sweet%20time%20replay.flac">FLAC</a>
+              <a href="https://archive.org/download/capsule-cutie-cinema-replay/02%20sweet%20time%20replay.mp3">MP3</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="track-num">3</td>
+            <td>キャンディーキューティー <span class="track-meta">(feat. Sonic Coaster Pop)</span></td>
+            <td>3:38</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/03%20キャンディーキューティー.flac">FLAC</a> <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/03%20キャンディーキューティー.mp3">MP3</a></td>
+          </tr>
+          <tr>
+            <td class="track-num">4</td>
+            <td>プラスチックガール <span class="track-meta">(feat. EeL)</span></td>
+            <td>5:16</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/04%20%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%AC%E3%83%BC%E3%83%AB.flac">FLAC</a>
+              <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/04%20%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%82%AC%E3%83%BC%E3%83%AB.mp3">MP3</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="track-num">5</td>
+            <td>french lesson <span class="track-meta">(feat. サブ&まみ)</span></td>
+            <td>3:26</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/05%20french%20lesson.flac">FLAC</a> <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/05%20french%20lesson.mp3">MP3</a></td>
+          </tr>
+          <tr>
+            <td class="track-num">6</td>
+            <td>music controller (piconova-mix)</td>
+            <td>4:27</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/06%20music%20controller%20%28piconova-mix%29.flac">FLAC</a>
+              <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/06%20music%20controller%20%28piconova-mix%29.mp3">MP3</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="track-num">7</td>
+            <td>おでかけ GO! GO! <span class="track-meta">(feat. Sylvia55)</span></td>
+            <td>4:05</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/07%20%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91%20GO%21%20GO%21.flac">FLAC</a>
+              <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/07%20%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91%20GO%21%20GO%21.mp3">MP3</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="track-num">8</td>
+            <td>fashion fashion <span class="track-meta">(feat. EeL)</span></td>
+            <td>6:14</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/08%20fashion%20fashion.flac">FLAC</a> <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/08%20fashion%20fashion.mp3">MP3</a></td>
+          </tr>
+          <tr>
+            <td class="track-num">9</td>
+            <td>ウダガワフライデー <span class="track-meta">(feat. COPTER 4016882)</span></td>
+            <td>4:19</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/09%20%E3%82%A6%E3%83%80%E3%82%AC%E3%83%AF%E3%83%95%E3%83%A9%E3%82%A4%E3%83%87%E3%83%BC.flac">FLAC</a>
+              <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/09%20%E3%82%A6%E3%83%80%E3%82%AC%E3%83%AF%E3%83%95%E3%83%A9%E3%82%A4%E3%83%87%E3%83%BC.mp3">MP3</a>
+            </td>
+          </tr>
+          <tr>
+            <td class="track-num">10</td>
+            <td>close</td>
+            <td>0:58</td>
+            <td class="links"><a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/10%20close.flac">FLAC</a> <a
+                href="https://archive.org/download/capsule-cutie-cinema-replay/10%20close.flac">MP3</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <br />
+      <h3>Media</h3>
+      <div class="scans">
+        <div class="scan-item">
+          <a href="scans/cover.jpg" target="_blank">
+            <img src="thumbs/cover.jpg" alt="Front cover">
+          </a>
+          <div>Front cover</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/cover%20with%20obi.jpg" target="_blank">
+            <img src="thumbs/cover%20with%20obi.jpg" alt="Front cover with OBI strip">
+          </a>
+          <div>Front cover with OBI strip</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/obi.jpg" target="_blank">
+            <img src="thumbs/obi.jpg" alt="OBI strip">
+          </a>
+          <div>OBI strip</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/tray.jpg" target="_blank">
+            <img src="thumbs/tray.jpg" alt="Tray">
+          </a>
+          <div>Tray</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/cd.jpg" target="_blank">
+            <img src="thumbs/cd.jpg" alt="CD">
+          </a>
+          <div>CD</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%200-15.jpg" target="_blank">
+            <img src="thumbs/booklet%200-15.jpg" alt="Booklet Front+Back">
+          </a>
+          <div>Booklet Front+Back</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%201-2.jpg" target="_blank">
+            <img src="thumbs/booklet%201-2.jpg" alt="Booklet (page 1-2)">
+          </a>
+          <div>Booklet (page 1-2)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%203-4.jpg" target="_blank">
+            <img src="thumbs/booklet%203-4.jpg" alt="Booklet (page 3-4)">
+          </a>
+          <div>Booklet (page 3-4)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%205-6.jpg" target="_blank">
+            <img src="thumbs/booklet%205-6.jpg" alt="Booklet (page 5-6)">
+          </a>
+          <div>Booklet (page 5-6)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%205-6.jpg" target="_blank">
+            <img src="thumbs/booklet%207-8.jpg" alt="Booklet (page 7-8)">
+          </a>
+          <div>Booklet (page 7-8)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%209-10.jpg" target="_blank">
+            <img src="thumbs/booklet%209-10.jpg" alt="Booklet (page 9-10)">
+          </a>
+          <div>Booklet (page 9-10)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%2011-12.jpg" target="_blank">
+            <img src="thumbs/booklet%2011-12.jpg" alt="Booklet (page 11-12)">
+          </a>
+          <div>Booklet (page 11-12)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/booklet%2013-14.jpg" target="_blank">
+            <img src="thumbs/booklet%2013-14.jpg" alt="Booklet (page 13-14)">
+          </a>
+          <div>Booklet (page 13-14)</div>
+        </div>
+        <div class="scan-item">
+          <a href="scans/back.jpg" target="_blank">
+            <img src="thumbs/back.jpg" alt="Back cover">
+          </a>
+          <div>Back cover</div>
+        </div>
+      </div>
+      <p><b>Archive credits:</b><br />Scans by @tweecafe on X/Twitter<br />Compiled by CookieEater858</p>
     </div>
-    <div class="scan-item">
-      <a href="scans/cover%20with%20obi.jpg" target="_blank">
-        <img src="thumbs/cover%20with%20obi.jpg" alt="Front cover with OBI strip">
-      </a>
-      <div>Front cover with OBI strip</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/obi.jpg" target="_blank">
-        <img src="thumbs/obi.jpg" alt="OBI strip">
-      </a>
-      <div>OBI strip</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/tray.jpg" target="_blank">
-        <img src="thumbs/tray.jpg" alt="Tray">
-      </a>
-      <div>Tray</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/cd.jpg" target="_blank">
-        <img src="thumbs/cd.jpg" alt="CD">
-      </a>
-      <div>CD</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%200-15.jpg" target="_blank">
-        <img src="thumbs/booklet%200-15.jpg" alt="Booklet Front+Back">
-      </a>
-      <div>Booklet Front+Back</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%201-2.jpg" target="_blank">
-        <img src="thumbs/booklet%201-2.jpg" alt="Booklet (page 1-2)">
-      </a>
-      <div>Booklet (page 1-2)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%203-4.jpg" target="_blank">
-        <img src="thumbs/booklet%203-4.jpg" alt="Booklet (page 3-4)">
-      </a>
-      <div>Booklet (page 3-4)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%205-6.jpg" target="_blank">
-        <img src="thumbs/booklet%205-6.jpg" alt="Booklet (page 5-6)">
-      </a>
-      <div>Booklet (page 5-6)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%205-6.jpg" target="_blank">
-        <img src="thumbs/booklet%207-8.jpg" alt="Booklet (page 7-8)">
-      </a>
-      <div>Booklet (page 7-8)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%209-10.jpg" target="_blank">
-        <img src="thumbs/booklet%209-10.jpg" alt="Booklet (page 9-10)">
-      </a>
-      <div>Booklet (page 9-10)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%2011-12.jpg" target="_blank">
-        <img src="thumbs/booklet%2011-12.jpg" alt="Booklet (page 11-12)">
-      </a>
-      <div>Booklet (page 11-12)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/booklet%2013-14.jpg" target="_blank">
-        <img src="thumbs/booklet%2013-14.jpg" alt="Booklet (page 13-14)">
-      </a>
-      <div>Booklet (page 13-14)</div>
-    </div>
-    <div class="scan-item">
-      <a href="scans/back.jpg" target="_blank">
-        <img src="thumbs/back.jpg" alt="Back cover">
-      </a>
-      <div>Back cover</div>
-    </div>
-  </div>
-<p><b>Archive credits:</b><br/>Scans by @tweecafe on X/Twitter<br/>Compiled by CookieEater858</p></div>
-<footer style="font-size: small;color:gray;">
-        CookieEater858 maintains a growing collection of J-Pop (mostly Shibuya-kei) songs, for you to enjoy!<br/>
-        All material provided here is served for archival/educational purposes only!<br/>
-        Downloading copyrighted content without permission is illegal and may bring legal consequences depending on your location.<br/>
-        By downloading any material from this website, you agree with these conditions:<br/>
-        1. You have a physical copy of, or previously bought at least once said material;<br/>
-        2. You free CookieEater858 and any entities behind this username of any responsibility for your actions.
+    <footer style="font-size: small;color:gray;">
+      CookieEater858 maintains a growing collection of J-Pop (mostly Shibuya-kei) songs, for you to enjoy!<br />
+      All material provided here is served for archival/educational purposes only!<br />
+      Downloading copyrighted content without permission is illegal and may bring legal consequences depending on your
+      location.<br />
+      By downloading any material from this website, you agree with these conditions:<br />
+      1. You have a physical copy of, or previously bought at least once said material;<br />
+      2. You free CookieEater858 and any entities behind this username of any responsibility for your actions.
     </footer>
-    </div>
+  </div>
 </body>
+
 </html>
